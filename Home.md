@@ -1,3 +1,3 @@
-#Telegram.Bot Wiki
+# Telegram.Bot Wiki
 
-[[Integration Tests|integ-tests]]
+[[Integration Tests|integration-tests]]
