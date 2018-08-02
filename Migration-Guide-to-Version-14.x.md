@@ -1,5 +1,3 @@
-# Migration from v13 to v14
-
 ## Date and Time
 
 All `DateTime` values are now in UTC format. Here are some examples of usage:
