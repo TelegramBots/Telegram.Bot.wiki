@@ -12,7 +12,7 @@ The article should provide you with the basic knowledge of what Telegram bots ar
 There are threee things you need to get started with making your very own bot:
 * [Basic documentation][docs]
 * [Advanced documentation][API docs]
-* [[An authentication token|Authentication-Token]]
+* [[An authorization token|Authorization-Token]]
 
 
 ### TelegramBotClient
