@@ -9,6 +9,10 @@ There is no way to do that with the API directly.
 You could store a list of known usernames, mapped to ids.
 This is *not* recommended, because usernames can be changed.
 
+### I am not receiving updates from channels.
+If you are using polling, you will have to subscribe to the `OnUpdate` event.
+Check the `UpdateType` of the `Update`. If it is `UpdateType.ChannelPost` then the `Update.ChannelPost` property will be set.
+
 ### This FAQ doesn't have my question on it. Where can I get my torch and pitchfork?
 Feel free to let us know in the [public group chat].
 
