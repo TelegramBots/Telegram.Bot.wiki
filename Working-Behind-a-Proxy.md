@@ -2,7 +2,7 @@
 
 The `TelegramBotClient` accepts an `IWebProxy` as a parameter in the constructor.
 
-To use an HTTP proxy, the 'WebProxy' class if what you will want to use.
+To use an HTTP proxy, the `WebProxy` class if what you will want to use.
 
 ```csharp
 using System.Net;
@@ -20,7 +20,7 @@ TelegramBotClient Bot = new TelegramBotClient("API Token", httpProxy);
 
 There is no direct support for socks proxies in the .NET Standard.
 
-You can use an [external NuGet package: HttpToSocks5Proxy][0].
+You can use an external NuGet package: [`HttpToSocks5Proxy`][0].
 
 A usage example can be found [here][1].
 
