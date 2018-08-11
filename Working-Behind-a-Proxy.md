@@ -19,6 +19,7 @@ TelegramBotClient Bot = new TelegramBotClient("API Token", httpProxy);
 ## Socks5 Proxy
 
 There is no direct support for socks proxies in the .NET Standard.
+
 You can use an [external NuGet package: HttpToSocks5Proxy][0].
 
 A usage example can be found [here][1].
