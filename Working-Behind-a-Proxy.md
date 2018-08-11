@@ -1,3 +1,6 @@
+Note that some countries (namely Iran) are blocking http and socks proxies from connecting to Telegram.
+If you live in such a country, consider using a VPN, Tor or moving the hosting to another country/cloud.
+
 ## HTTP Proxy
 
 The `TelegramBotClient` accepts an `IWebProxy` as a parameter in the constructor.
