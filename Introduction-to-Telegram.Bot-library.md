@@ -9,7 +9,7 @@ The article should provide you with the basic knowledge of what Telegram bots ar
 
 #### Prerequisites
 
-There are threee things you need to get started with making your very own bot:
+There are three things you need to get started with making your very own bot:
 * [Basic documentation][docs]
 * [Advanced documentation][API docs]
 * [[An authorization token|Authorization-Token]]
@@ -31,10 +31,10 @@ Try to reuse the `TelegramBotClient` instance, as it encapsulates an `HttpClient
 
 
 There are two main things this class will help you with:
-* [[getting updates|Getting-Updates]]
-* [[sending messages|Sending-Messages]]
+* [[Getting updates|Getting-Updates]]
+* [[Sending messages|Sending-Messages]]
 
-Also take a look at the [[Example Hello Bot|Example-Hello-Bot]], that goes over the basics of making your bot.
+Also take a look at the [[Example Hello Bot|Example-Hello-Bot]], that goes over the basics of making a bot.
 
 ## Getting help
 
@@ -45,10 +45,10 @@ First, *please* consult the [documentation]. Most of the time the solution is hi
 If you can't find an answer there, check out the [[FAQ]]. Odds are someone else already had a similar question.
 
 If that fails, feel free to join our [Group Chat] on Telegram, and ask any questions you might have there.
-Remember to ask, and not [ask to ask].
+Remember, [don't ask to ask, just ask][ask to ask].
 
 If you believe you found a bug, or you have a feature request, feel free to open an [issue] on [GitHub].
-If you'd like you can also open a [pull request], but read the [contributing guidelines] first.
+If you'd like, you can also open a [pull request], but read the [contributing guidelines] first.
 
 
 <!-- Project -->
