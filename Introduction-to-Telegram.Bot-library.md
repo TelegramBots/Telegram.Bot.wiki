@@ -7,7 +7,7 @@ The article should provide you with the basic knowledge of what Telegram bots ar
 
 ## Getting started
 
-#### Prerequisites
+### Prerequisites
 
 There are three things you need to get started with making your very own bot:
 * [Basic documentation][docs]
@@ -34,7 +34,9 @@ There are two main things this class will help you with:
 * [[Getting updates|Getting-Updates]]
 * [[Sending messages|Sending-Messages]]
 
-Also take a look at the [[Example Hello Bot|Example-Hello-Bot]], that goes over the basics of making a bot.
+### Example
+
+Take a look at the [[Example Hello Bot|Example-Hello-Bot]], that goes over the basics of making a bot.
 
 ## Getting help
 
