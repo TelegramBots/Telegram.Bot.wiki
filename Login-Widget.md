@@ -1,5 +1,3 @@
-## Login Widget
-
 Everything related to the [Telegram Login Widget][0] has been moved to a separate repository:
 [`Telegram.Bot.Extensions.LoginWidget`][1]
 
