@@ -38,13 +38,15 @@ There are two main things this class will help you with:
 
 Take a look at the [[Example Hello Bot|Example-Hello-Bot]], that goes over the basics of making a bot.
 
+You might also find an example [echo bot] helpful.
+
 ## Getting help
 
 If you encounter a problem, don't panic!
 
 First, *please* consult the [documentation]. Most of the time the solution is hidden right there.
 
-If you can't find an answer there, check out the [[FAQ]]. Odds are someone else already had a similar question.
+If you can't find an answer there, check out the [[FAQ]]. Odds are, someone else already had a similar question.
 
 If that fails, feel free to join our [Group Chat] on Telegram, and ask any questions you might have there.
 Remember, [don't ask to ask, just ask][ask to ask].
@@ -60,6 +62,7 @@ If you'd like, you can also open a [pull request], but read the [contributing gu
 [Issue]: https://github.com/TelegramBots/Telegram.Bot/issues
 [Pull request]: https://github.com/TelegramBots/Telegram.Bot/pulls
 [Contributing guidelines]: https://github.com/TelegramBots/Telegram.Bot/blob/master/CONTRIBUTING.md
+[Echo bot]: https://github.com/TelegramBots/Telegram.Bot.Examples/blob/master/Telegram.Bot.Examples.Echo/Program.cs
 
 <!-- Telegram -->
 [@BotFather]: https://telegram.me/botfather
