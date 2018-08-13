@@ -45,11 +45,11 @@ Example taken from [`HttpToSocks5Proxy`'s readme].
 
 **Note: Do not use this in production as it has increased latency and abysmal bandwidth.**
 
-*Using this method you can avoid restrictions in some countries.
+*Using this method, you can avoid restrictions in some countries.
 It might be useful to developers for testing, before pushing new versions to hosting providers.*
 
 1. Install [Tor Browser]
-2. Open the `torcc` file with a text editor (Found in Tor/Browser/Tor Browser/Data/Tor)
+2. Open the `torcc` file with a text editor (Found in `Tor Browser\Browser\TorBrowser\Data\Tor`)
 3. Add the following lines:
 ```
 EntryNodes {NL}
@@ -57,7 +57,7 @@ ExitNodes {NL}
 StrictNodes 1
 SocksPort 127.0.0.1:9050
 ```
-4. Look at the [Socks5 proxy](#Socks5-Proxy) example above.
+4. Look at the [Socks5 proxy](#socks5-proxy) example above.
 5. Start the Tor Browser
 
 Usage:
