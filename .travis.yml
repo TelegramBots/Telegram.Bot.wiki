@@ -1,0 +1,15 @@
+script:
+- |-
+  git config user.name "MihaZupan"
+  git config user.email "mihazupan.zupan1@gmail.com"
+  git remote remove origin
+  git remote add origin https://$GITHUB_API_KEY@github.com/MihaZupan/Telegram.Bot.Wiki.Sync.git > /dev/null 2>&1
+  git remote add upstream https://$GITHUB_API_KEY@github.com/TelegramBots/Telegram.Bot.wiki.git > /dev/null 2>&1
+  git fetch origin
+  git fetch upstream
+  git merge upstream/master --no-edit
+  git push origin HEAD:master > /dev/null 2>&1
+  git push upstream HEAD:master > /dev/null 2>&1
+env:
+  global:
+    secure: IG+qoyYXfB4k8cjWYJt7c9FmlIBSmWki3KdrAAP50M8YBIkkFys2zLr1GkcwkW3HaNezsQpxjCbye8bj5d/xXFRJBaPuWiiQePLNhy2FutxOcmbE8I6zQNWkQ/Ar4SZgLqTNDs/F44PZG89hWPuN3RfrIA5+U5sia9c3C630McTMHglrY/PtlsQtAVdK+wvFeymufuUrXiXyPOpBRN1pJ72KsbsyL647dPka2fO3iFlTwa1kXj2Q2ZUDjjdHtXlnaQ2JterpS8J5jEshDOmcscmZXBBhUolhf9bSiEc5hXegt1jhdZgrToetxlBRZEGk6GD3cReXXbawfAB1alOr+T5xQ5b8mDmzD4QFlgyEWEklVgbiNws8jsQEJQ1asN/0kahsX1oGM0TZ5NOzkBl8k9mfdWhJoisutd7dd6sx1MvwLqglsAFoQjP08qyvZlrLRiBqV8bqcatwq/AJSqNoNrs+ESwLoLeSy1XXJBVFmqIzIvRmGf0lScKzobVb4cS2sT0FYIFnsUWAwdDr/9dtipI0ExpXLjnHWmOu4LRoWdTt0VUM7aD+xReR2cJDRPUA4lAFfTapnVwlLoHNFano3+y1/4/trKYrxrKjluWnUTOoJo6FOtIdOejoGaz9ckMxuTG6KI8HZp3ckUK+oAAJxLrVacKjDM6+WVwmC5NLLug=
