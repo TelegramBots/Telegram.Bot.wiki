@@ -1,4 +1,19 @@
 # [![Logo](https://avatars0.githubusercontent.com/u/29953658?s=80) Telegram.Bot](https://github.com/TelegramBots/Telegram.Bot)
 
 # Documentation
-Documentation is located at https://telegrambots.github.io/book/
+Documentation for this library can be found there:  
+👉 https://telegrambots.github.io/book/
+
+# Bot Frameworks based on Telegram.Bot
+
+If you want more high-level integrated features for your bot, you may want to consider using one of these Bot Frameworks, built around Telegram.Bot.
+
+| Repository |  |
+|:-|-|
+|https://github.com/wiz0u/YourEasyBot|[![Star on GitHub](https://img.shields.io/github/stars/wiz0u/YourEasyBot.svg?style=social)](https://github.com/wiz0u/YourEasyBot)|
+|https://github.com/TgBotFramework/TgBotFramework|[![Star on GitHub](https://img.shields.io/github/stars/TgBotFramework/TgBotFramework.svg?style=social)](https://github.com/TgBotFramework/TgBotFramework)|
+|https://github.com/immmdreza/FlamingoFramework|[![Star on GitHub](https://img.shields.io/github/stars/immmdreza/FlamingoFramework.svg?style=social)](https://github.com/immmdreza/FlamingoFramework)|
+|https://github.com/MajMcCloud/TelegramBotFramework|[![Star on GitHub](https://img.shields.io/github/stars/MajMcCloud/TelegramBotFramework.svg?style=social)](https://github.com/MajMcCloud/TelegramBotFramework)|
+|https://github.com/TelegramUpdater/TelegramUpdater|[![Star on GitHub](https://img.shields.io/github/stars/TelegramUpdater/TelegramUpdater.svg?style=social)](https://github.com/TelegramUpdater/TelegramUpdater)|
+
+If you wrote a new framework, [contact us](https://t.me/joinchat/B35YY0QbLfd034CFnvCtCA) to have it added there.
