@@ -1,5 +1,3 @@
-# [![Logo](https://avatars0.githubusercontent.com/u/29953658?s=80) Telegram.Bot](https://github.com/TelegramBots/Telegram.Bot)
-
 # Documentation
 Documentation for this library can be found there:  
 👉 https://telegrambots.github.io/book/
