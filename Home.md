@@ -17,5 +17,6 @@ If you want more high-level integrated features for your bot, you may want to co
 |https://github.com/MajMcCloud/TelegramBotFramework|[![Star on GitHub](https://img.shields.io/github/stars/MajMcCloud/TelegramBotFramework.svg?style=social)](https://github.com/MajMcCloud/TelegramBotFramework)|
 |https://github.com/TelegramUpdater/TelegramUpdater|[![Star on GitHub](https://img.shields.io/github/stars/TelegramUpdater/TelegramUpdater.svg?style=social)](https://github.com/TelegramUpdater/TelegramUpdater)|
 |https://github.com/k-paul-acct/minimal-telegram-bot|[![Star on GitHub](https://img.shields.io/github/stars/k-paul-acct/minimal-telegram-bot.svg?style=social)](https://github.com/k-paul-acct/minimal-telegram-bot)|
+|https://github.com/tcortega/Vexel.Telegram|[![Star on GitHub](https://img.shields.io/github/stars/tcortega/Vexel.Telegram.svg?style=social)](https://github.com/tcortega/Vexel.Telegram)|
 
 If you wrote a new framework, [contact us](https://t.me/joinchat/B35YY0QbLfd034CFnvCtCA) to have it added there.
