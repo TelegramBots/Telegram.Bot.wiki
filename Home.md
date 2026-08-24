@@ -11,6 +11,7 @@ If you want more high-level integrated features for your bot, you may want to co
 
 | Repository |  |
 |:-|-|
+|https://github.com/prethink/PRTelegramBot ([Website](https://prethink.gitbook.io/prtelegrambot))|[![Star on GitHub](https://img.shields.io/github/stars/prethink/PRTelegramBot.svg?style=social)](https://github.com/prethink/PRTelegramBot)|
 |https://github.com/Rikitav/Telegrator ([Website](https://rikitav.github.io/telegrator.docs))|[![Star on GitHub](https://img.shields.io/github/stars/Rikitav/Telegrator.svg?style=social)](https://github.com/Rikitav/Telegrator)|
 |https://github.com/MajMcCloud/TelegramBotFramework ([ReadMe](https://github.com/MajMcCloud/TelegramBotFramework/blob/master/README.md#index))|[![Star on GitHub](https://img.shields.io/github/stars/MajMcCloud/TelegramBotFramework.svg?style=social)](https://github.com/MajMcCloud/TelegramBotFramework)|
 |https://github.com/k-paul-acct/minimal-telegram-bot ([ReadMe](https://github.com/k-paul-acct/minimal-telegram-bot/blob/main/README.md#welcome-to-the-minimal-telegram-bot-project))|[![Star on GitHub](https://img.shields.io/github/stars/k-paul-acct/minimal-telegram-bot.svg?style=social)](https://github.com/k-paul-acct/minimal-telegram-bot)|
