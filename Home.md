@@ -11,6 +11,7 @@ If you want more high-level integrated features for your bot, you may want to co
 
 | Repository |  |
 |:-|-|
+|https://github.com/Rikitav/PolyBot ([Website](https://poly-bot.mintlify.site/)) _-new!-_|[![Star on GitHub](https://img.shields.io/github/stars/Rikitav/PolyBot.svg?style=social)](https://github.com/Rikitav/PolyBot)|
 |https://github.com/prethink/PRTelegramBot ([Website](https://prethink.gitbook.io/prtelegrambot))|[![Star on GitHub](https://img.shields.io/github/stars/prethink/PRTelegramBot.svg?style=social)](https://github.com/prethink/PRTelegramBot)|
 |https://github.com/Rikitav/Telegrator ([Website](https://rikitav.github.io/telegrator.docs))|[![Star on GitHub](https://img.shields.io/github/stars/Rikitav/Telegrator.svg?style=social)](https://github.com/Rikitav/Telegrator)|
 |https://github.com/MajMcCloud/TelegramBotFramework ([ReadMe](https://github.com/MajMcCloud/TelegramBotFramework/blob/master/README.md#index))|[![Star on GitHub](https://img.shields.io/github/stars/MajMcCloud/TelegramBotFramework.svg?style=social)](https://github.com/MajMcCloud/TelegramBotFramework)|
